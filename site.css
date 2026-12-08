@@ -91,7 +91,7 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
   justify-content: center;
   align-items: center;
   gap: .75rem;
-  background: #080808;
+  background: #faf9fa;
   border-bottom: 1px solid var(--line);
 }
 .social-links a {
@@ -100,7 +100,7 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
   height: 52px;
   place-items: center;
 }
-.social-links a:focus-visible { outline-offset: -3px; }
+.social-links a:focus-visible { outline-color: #34303a; outline-offset: -3px; }
 .social-icon {
   width: 26px;
   height: 26px;
