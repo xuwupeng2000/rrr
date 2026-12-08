@@ -86,3 +86,27 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
   header .brand, header nav { grid-column: 1; justify-self: center; }
   header nav { justify-content: center; }
 }
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .75rem;
+  background: #080808;
+  border-bottom: 1px solid var(--line);
+}
+.social-links a {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+}
+.social-links a:focus-visible { outline-offset: -3px; }
+.social-icon {
+  width: 26px;
+  height: 26px;
+  background: var(--accent);
+  mask: var(--social-mark) center / contain no-repeat;
+}
+.social-instagram { --social-mark: url("assets/social/instagram.svg"); }
+.social-tiktok { --social-mark: url("assets/social/tiktok.svg"); }
+.social-soundcloud { --social-mark: url("assets/social/soundcloud.svg"); }
