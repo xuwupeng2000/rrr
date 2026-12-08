@@ -61,5 +61,4 @@ footer p { margin: 0; color: var(--muted); font-size: .85rem; }
 .game-gallery .game-screen { margin-top: 0; }
 @media (min-width: 721px) {
   .game-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .game-gallery .game-screen:first-child { grid-column: 1 / -1; }
 }
