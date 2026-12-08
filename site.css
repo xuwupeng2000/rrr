@@ -90,14 +90,18 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: .75rem;
+  width: fit-content;
+  gap: .15rem;
+  margin: .55rem auto;
+  padding: 0 .45rem;
   background: #faf9fa;
-  border-bottom: 1px solid var(--line);
+  border-radius: 999px;
 }
 .social-links a {
   display: grid;
   width: 52px;
-  height: 52px;
+  height: 44px;
+  border-radius: 999px;
   place-items: center;
 }
 .social-links a:focus-visible { outline-color: #34303a; outline-offset: -3px; }
