@@ -16,7 +16,7 @@ img { display: block; max-width: 100%; }
 header { border-bottom: 1px solid var(--line); }
 .bar { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .brand { flex: 0 0 auto; }
-.brand img { width: 174px; height: auto; padding-block: .35rem; }
+.brand img { width: 87px; height: auto; padding-block: .35rem; }
 nav { display: flex; gap: .85rem; flex-wrap: wrap; align-items: center; }
 nav a { text-decoration: none; font-size: .84rem; }
 nav a:hover, nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: .35rem; }
@@ -48,7 +48,7 @@ footer p { margin: 0; color: var(--muted); font-size: .85rem; }
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 2rem); }
   .bar { min-height: 66px; }
-  .brand img { width: 128px; }
+  .brand img { width: 64px; }
   nav { gap: .55rem; }
   nav a { font-size: .76rem; }
   .game-grid { grid-template-columns: 1fr; }
