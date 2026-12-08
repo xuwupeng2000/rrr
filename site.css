@@ -104,9 +104,6 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
 .social-icon {
   width: 26px;
   height: 26px;
-  background: var(--accent);
-  mask: var(--social-mark) center / contain no-repeat;
+  object-fit: contain;
 }
-.social-instagram { --social-mark: url("assets/social/instagram.svg"); }
-.social-tiktok { --social-mark: url("assets/social/tiktok.svg"); }
-.social-soundcloud { --social-mark: url("assets/social/soundcloud.svg"); }
+.social-soundcloud { width: 30px; height: 30px; }
