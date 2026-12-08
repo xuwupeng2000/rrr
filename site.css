@@ -57,3 +57,5 @@ footer p { margin: 0; color: var(--muted); font-size: .85rem; }
   .game-grid { grid-template-columns: 1fr; }
   .mv-play { inset: auto auto .65rem .65rem; font-size: .87rem; }
 }
+.game-gallery { display: grid; gap: 1rem; margin-top: 2.25rem; }
+.game-gallery .game-screen { margin-top: 0; }
