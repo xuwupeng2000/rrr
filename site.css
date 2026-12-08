@@ -94,7 +94,7 @@ header nav { grid-column: 3; justify-self: end; justify-content: end; }
   gap: .15rem;
   margin: .55rem auto;
   padding: 0 .45rem;
-  background: #faf9fa;
+  background: #c9bfcc;
   border-radius: 999px;
 }
 .social-links a {
